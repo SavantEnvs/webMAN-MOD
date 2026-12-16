@@ -1,0 +1,11 @@
+project: savantenvs/webMAN-MOD
+target: fuzz-netiso
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-netiso/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_netiso
+    libfuzzer: true
+    timeout: 5
