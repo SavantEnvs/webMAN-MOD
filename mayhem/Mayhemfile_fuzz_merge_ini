@@ -1,0 +1,11 @@
+project: savantenvs/webMAN-MOD
+target: fuzz-merge-ini
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-merge-ini/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_merge_ini
+    libfuzzer: true
+    timeout: 5
